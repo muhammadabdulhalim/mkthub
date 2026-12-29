@@ -3,7 +3,7 @@
  * MKTHUB — Live Backend Connector (Google Apps Script Web App)
  * GANTI nilai API_ENDPOINT di bawah dengan URL /exec hasil Deploy Web App Apps Script.
  * ===================================================================================== */
-const API_ENDPOINT = 'TEMPEL_URL_WEB_APP_APPS_SCRIPT_DI_SINI';
+const API_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxqtdugaVoVFmjYvii8KDFWdVGCVv2X8ql7sbvEk9jk23ipTxrKJ-hDp1mN7I2LyjuV/exec';
 const API_TIMEOUT_MS = 25000;
 const TOKKEY = 'g88hub.token';
 const LOOK_MAX = 4;
